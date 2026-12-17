@@ -1,0 +1,1 @@
+Hi, I'm Jernick. QA Engineer / SDET with about 2 years of experience and a B.Tech in Computer Science Engineering. I love building and testing web apps, and I'm now learning DevOps, Git and Linux to grow as a full-stack engineer.
